@@ -14,5 +14,5 @@ chromeでしか動作しません
 1. あああ
 2. いいい
 [aaaaa](http://cotuvideo.xyz)
-*太字*
-_イタリック_
+***太字***
+__italic__
